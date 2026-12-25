@@ -2,7 +2,7 @@
 
 I'm a product engineer. I like the whole road, from the first sketch to the server it runs on.
 
-**[Read my story](https://vandycklai.github.io)**, **[see every project and job](https://www.vandycklai.workers.dev)** or **[find me anywhere](https://laikaiyong.github.io)**.
+**[Read my story](https://vandycklai.github.io)**, with every project, job and community in it. **[See what I'm building](https://www.vandycklai.workers.dev)** or **[find me anywhere](https://laikaiyong.github.io)**.
 
 ### 龙 Now
 - **[Gacha](https://pull.gacha.game)**: I led the team of four that built its mobile app for collectible trading cards, and I look after payments.
